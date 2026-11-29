@@ -1,0 +1,36 @@
+{
+  "_ayuda": "Copia este archivo como busqueda.json (instalar.sh lo hace) y cámbialo a tu gusto. Las claves que empiezan con _ son solo notas.",
+
+  "pais": "Dominican|República Dominicana",
+  "_pais": "Cómo aparece tu país en las ofertas (expresión regular). Sirve para dejar pasar las ofertas de un solo país cuando es el tuyo.",
+
+  "linkedin": {
+    "palabras": [".NET", "C#", "React", "Full Stack", "Node.js", "JavaScript", "TypeScript", "Frontend",
+                 "Desarrollador", "Software Engineer", "Junior Developer", "Backend"],
+    "lugares": [
+      {"lugar": "Latin America", "solo_remoto": true},
+      {"lugar": "Dominican Republic", "solo_remoto": false}
+    ],
+    "niveles": "1,2",
+    "_niveles": "1 = prácticas, 2 = junior, 3 = asociado, 4 = semi senior. Separados por coma."
+  },
+
+  "getonboard": {
+    "palabras": ["react", "net", "node", "typescript", "javascript", "fullstack", "junior", "c#"]
+  },
+
+  "computrabajo": {
+    "dominio": "do.computrabajo.com",
+    "_dominio": "Cambia «do» por tu país: co, mx, pe, ar, cl, ec… Déjalo vacío para no usar Computrabajo.",
+    "paginas": ["trabajo-de-desarrollador", "trabajo-de-programador", "trabajo-de-desarrollador-junior",
+                "trabajo-de-desarrollador-web", "trabajo-de-full-stack", "trabajo-de-net", "trabajo-de-react"]
+  },
+
+  "remotive": true,
+  "jobicy": true,
+
+  "excluir_titulo": "senior|s[eê]nior|\\bsr\\.?\\b|\\blead\\b|principal|staff|manager|gerente|architect|arquitect|director|head of|\\bjava\\b|python|django|php|golang|ruby|rails|salesforce|\\bsap\\b|odoo|data |datos|devops|\\bsre\\b|\\bqa\\b|tester|android|\\bios\\b|flutter|kotlin|swift|mobile|m[oó]vil|sales|ventas|soporte|support|help ?desk|ciber|security|seguridad|marketing|recruit|reclut|pleno|\\biii\\b|\\bii\\b|\\biv\\b|embebid|embedded|desenvolv|engenheir|\\bvaga\\b|\\b(m[eé]xico|brazil|brasil|chile|colombia|argentina|per[uú]|usa?|canada|europe)[ -]only\\b",
+  "_excluir_titulo": "Si el título tiene algo de esto, la oferta no se muestra. Quita de aquí tu stack: por ejemplo, borra «python|django|» si programas en Python.",
+
+  "titulo_debe_tener": "desarroll|programad|developer|software|full ?stack|front ?end|back ?end|\\.net|react|node|web|engineer"
+}

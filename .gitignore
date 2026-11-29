@@ -1,0 +1,12 @@
+# Tus datos personales: NUNCA se suben a este repo compartido
+perfil.md
+busqueda.json
+datos/
+
+# Archivos de trabajo
+herramientas/tmp/
+.venv/
+__pycache__/
+*.pyc
+~$*
+.DS_Store
